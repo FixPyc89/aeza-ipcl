@@ -1,0 +1,8 @@
+.ipcl-results { margin-top: 12px; overflow-x: auto; }
+.ipcl-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.ipcl-table th, .ipcl-table td { padding: 6px 8px; border-bottom: 1px solid rgba(0,0,0,0.08); text-align: left; }
+.ipcl-loading { padding: 8px 0; opacity: 0.8; }
+.ipcl-error { color: #c00; padding: 8px 0; }
+.ipcl-trace { margin: 8px 0 0 0; padding-left: 18px; }
+.ipcl-trace-error { color: #c00; padding: 6px 0; }
+.ipcl-map { width: 100%; height: 300px; }

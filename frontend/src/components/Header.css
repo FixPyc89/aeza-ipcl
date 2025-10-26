@@ -1,0 +1,82 @@
+/* src/components/Header.css */
+.header {
+  background: linear-gradient(135deg, #333F50 0%, #8497B0 100%);
+  box-shadow: 0 2px 20px rgba(0,0,0,0.3);
+}
+
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* .logo-image {
+  height: 40px;
+  width: auto;
+  filter: brightness(0) invert(1);
+} */
+
+.logo-text h1 {
+  color: white;
+  font-size: 1.8rem;
+  margin: 0;
+  line-height: 1;
+}
+
+.logo-text span {
+  color: rgba(255,255,255,0.8);
+  font-size: 0.9rem;
+  display: block;
+  margin-top: 0.2rem;
+}
+
+.header-nav {
+  display: flex;
+  gap: 2rem;
+}
+
+.header-nav a {
+  text-decoration: none;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  font-weight: 500;
+  background: rgba(255,255,255,0.1);
+}
+
+.header-nav a:hover,
+.header-nav a.active {
+  background: rgba(255,255,255,0.2);
+  color: white;
+}
+
+.header-bottom {
+  background: #333F50;
+  padding: 0.75rem 2rem;
+}
+
+.contact-info {
+  display: flex;
+  gap: 2rem;
+  justify-content: flex-end;
+}
+
+.contact-info span {
+  color: rgba(255,255,255,0.8);
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.contact-info span:hover {
+  color: white;
+}
